@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Data Inti Pernikahan</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head> 
+<body>
+
+<div class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-lg-8">
+            <div class="form-card p-4 p-md-5">
+                <div class="text-center mb-4">
+                    <h3 class="fw-bold text-success"><i class="fa-solid fa-pen-to-square me-2"></i>Form Data Pernikahan</h3>
+                    <p class="text-muted">Isi data di bawah ini untuk memperbarui variabel JSON undangan.</p>
+                </div>
+
+                <form id="simpleJsonForm">
+                    
+                    <!-- KATEGORI 1: MEMPELAI PRIA -->
+                    <div class="section-title"><i class="fa-solid fa-mars me-2 text-primary"></i>Mempelai Pria</div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Nama Depan</label>
+                            <input type="text" id="priaDepan" class="form-control" value="Putukhal" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Nama Belakang</label>
+                            <input type="text" id="priaBelakang" class="form-control" value="Arifin" required>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-4 mb-3">
+                            <label class="form-label">Nama Panggilan</label>
+                            <input type="text" id="priaPanggilan" class="form-control" value="Arif" required>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <label class="form-label">Nama Bapak</label>
+                            <input type="text" id="priaBapak" class="form-control" value="H. Murdih bin Mahir" required>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <label class="form-label">Nama Ibu</label>
+                            <input type="text" id="priaIbu" class="form-control" value="Mutiyah" required>
+                        </div>
+                    </div>
+
+                    <!-- KATEGORI 2: MEMPELAI WANITA -->
+                    <div class="section-title"><i class="fa-solid fa-venus me-2 text-danger"></i>Mempelai Wanita</div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Nama Depan</label>
+                            <input type="text" id="wanitaDepan" class="form-control" value="Nur" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label">Nama Belakang</label>
+                            <input type="text" id="wanitaBelakang" class="form-control" value="Watti" required>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-4 mb-3">
+                            <label class="form-label">Nama Panggilan</label>
+                            <input type="text" id="wanitaPanggilan" class="form-control" value="Watti" required>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <label class="form-label">Nama Bapak</label>
+                            <input type="text" id="wanitaBapak" class="form-control" value="Cecep Supriyadi" required>
+                        </div>
+                        <div class="col-md-4 mb-3">
+                            <label class="form-label">Nama Ibu</label>
+                            <input type="text" id="wanitaIbu" class="form-control" value="Yanih Nurliani" required>
+                        </div>
+                    </div>
+
+                    <!-- KATEGORI 3: AKAD & RESEPSI -->
+                    <div class="section-title"><i class="fa-solid fa-calendar-days me-2 text-success"></i>Waktu & Tempat Acara</div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label fw-bold text-success">Tanggal Akad</label>
+                            <input type="text" id="akadTanggal" class="form-control" value="14 Juni 2026" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label fw-bold text-success">Jam Akad</label>
+                            <input type="text" id="akadJam" class="form-control" value="08.00 WIB - Selesai" required>
+                        </div>
+                    </div>
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label fw-bold text-success">Tanggal Resepsi</label>
+                            <input type="text" id="resTanggal" class="form-control" value="Sabtu, 3 Oktober 2026" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label fw-bold text-success">Jam Resepsi</label>
+                            <input type="text" id="resJam" class="form-control" value="09.00 WIB - Selesai" required>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label">Alamat Lengkap Acara (Akad & Resepsi)</label>
+                        <textarea id="alamatAcara" class="form-control" rows="2" required>Jl. H. Nurleman RT. 002 RW. 003, Kel. Benda Baru, Kec. Pamulang, Tangerang Selatan</textarea>
+                    </div>
+                    <div class="mb-4">
+                        <label class="form-label">Link Google Maps</label>
+                        <input type="url" id="linkGmaps" class="form-control" value="https://maps.app.goo.gl/1kM9KC9m7d477zxD9" required>
+                    </div>
+
+                    <!-- SUBMIT BUTTON -->
+                    <div class="d-grid gap-2">
+                        <button type="submit" class="btn btn-whatsapp btn-lg py-3">
+                            <i class="fa-brands fa-whatsapp me-2"></i>Kirim Update JSON ke WhatsApp
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
